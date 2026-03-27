@@ -1,0 +1,130 @@
+* {
+ margin: 0;
+ padding: 0;
+ box-sizing: border-box;
+}
+ html, body {
+ width: 100%;
+ height: 100%;
+}
+
+main {
+    width: 100%;
+    height: 100vh;
+    background-color: #000;
+    color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+}
+
+.profile{
+    width: 100%;
+    height: 100%;
+    max-width: 320px;
+    height: 600px;
+
+    display: flex;
+    flex-direction: column;
+    color: #fff;
+    background-color: #000;
+    border: 3px solid #1a1a1a;
+    padding: 5px;
+    border-radius: 10px;
+}
+
+header {
+   width: 100%;
+   height: 20px;
+   display: flex;
+   align-items: center;
+   justify-content: space-between;
+}
+
+header i {
+    font-size: 24px;
+    cursor: pointer;
+}
+
+.profile-card {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 1rem;
+    text-align: center;
+}
+.profile-card .profile-img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    margin-bottom: 20px;
+}
+
+.profile-card .profile-img img {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+}
+.profile-card .profile-user-name {
+    margin-bottom: 20px;;
+}
+
+.profile-card .profile-user-name h2 {
+    font-size: 22px;
+    color: #fff;
+    margin-bottom: 0.2rem;
+}
+
+.profile-card .profile-user-name p {
+    font-size: 16px;
+    color: #797979;
+}
+
+.profile-info {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+.profile-info .info-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    background-color: #1a1a1a;
+    padding: 10px 15px;
+    border-radius: 10px;
+    
+}
+
+.profile-info .info-item h3 {
+    font-size: 20px;
+    color: #fff;
+}
+
+
+.profile-info .info-item p {
+    font-size: 16px;
+    color: #4e4e4e;
+}
+
+.profile-info-new {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 20px;
+    gap: 20px;
+}
+
+.profile-info-new button {
+    padding: 10px 20px;
+    background-color: #979797;
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
